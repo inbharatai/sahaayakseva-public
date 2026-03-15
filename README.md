@@ -55,7 +55,7 @@
 
 ## What is Sahaayak Seva?
 
-**Sahaayak Seva** (&#2360;&#2361;&#2366;&#2351;&#2325; &#2360;&#2375;&#2357;&#2366; -- *"Helpful Service"* in Hindi) is an AI-powered field assistant designed for **India's 1.4 million Anganwadi workers**. It combines child growth monitoring, maternal health tracking, AI chat, voice I/O, document scanning, government scheme lookup, nutrition guidance, and multilingual news -- built for low-bandwidth, high-impact environments across **13 Indian languages**.
+**Sahaayak Seva** (&#2360;&#2361;&#2366;&#2351;&#2325; &#2360;&#2375;&#2357;&#2366; -- *"Helpful Service"* in Hindi) is an AI-powered field assistant originally designed for **India's 1.4 million Anganwadi (public health) workers**. It combines child growth monitoring, maternal health tracking, AI chat, voice I/O, document scanning, government scheme lookup, nutrition guidance, and multilingual news -- built for low-bandwidth, high-impact environments resilient enough for global use.
 
 <div align="center">
 
@@ -64,6 +64,12 @@
 </div>
 
 Powered by GPT and Claude -- child/mother tracking, notes, reminders, reports, nutrition guides, and the scheme database work fully without any API key.
+
+<br/>
+
+## 🌍 About & Global Adaptability
+
+Created to digitize grassroots health and welfare systems, **Sahaayak Seva's** architecture is agnostic to geography. With features like offline-first WHO growth standard tracking, multilingual document scanning, and accessible voice interfaces, the platform is ready for internationalization. **Global governments, NGOs, and public health organizations** can adapt Sahaayak Seva to empower their frontline health workers anywhere in the world, overcoming literacy and resource barriers.
 
 <br/>
 
@@ -588,6 +594,10 @@ This project is licensed under the **MIT License** -- see the [LICENSE](LICENSE)
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 <sub>If Sahaayak Seva helped you, give it a star -- it means the world to us!</sub>
+
+<br/><br/>
+
+**#SahaayakSeva #TechForGood #GlobalHealth #PublicHealth #FrontlineWorkers #AIForGood #GovTech #OpenSource #InclusiveTech**
 
 <br/>
 
